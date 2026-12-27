@@ -1,0 +1,12 @@
+# Build artifacts
+build/
+*.o
+*.exe
+
+# Runtime logs
+*.log
+
+# IDE / tool metadata
+.arts/
+.codeartsdoer/
+.security/

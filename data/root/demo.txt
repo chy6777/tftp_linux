@@ -1,0 +1,11 @@
+TFTP 演示文件
+================
+
+这是服务端根目录中的示例文件，可用于演示下载（GET）。
+包含中文与英文，以及若干行文本，便于验证 netascii 模式。
+
+Line 1: hello tftp
+Line 2: the quick brown fox jumps over the lazy dog
+Line 3: 计算机网络编程期末项目
+
+上传测试时，服务端默认禁止覆盖已存在文件，请使用新的文件名。
